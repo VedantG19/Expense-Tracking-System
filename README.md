@@ -16,7 +16,7 @@ This project is an expense management system that consists of a Streamlit fronte
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/VedantGirhe/ai-powered-career-guide.git
+   https://github.com/VedantG19/Expense-Tracking-System.git
    ```
 1. **Install dependencies:**:   
    ```commandline
@@ -31,3 +31,4 @@ This project is an expense management system that consists of a Streamlit fronte
     streamlit run frontend/app.py
 
    ```
+
